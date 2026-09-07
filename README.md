@@ -1,3 +1,19 @@
+
+
+![Tests](https://github.com/fymunotbready-ctrl/passdesk/actions/workflows/test.yml/badge.svg)
+
+
+
+
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+
+
+
+
+![License](https://img.shields.io/badge/license-MIT-green)
+
+
+
 # PassDesk
 
 Next satellite passes from a public two-line element set.
@@ -23,3 +39,16 @@ python3 -m unittest test_passes.py
 
 ## Portfolio one-liner
 PassDesk — TLE period for ISS-class mean motion matches ~92 minutes.
+
+## Project Structure
+
+.
+├── src/            # source code
+├── tests/          # unit tests
+├── .github/workflows/test.yml   # CI: runs tests on every push
+├── LICENSE
+└── README.md
+
+## Running
+
+python3 -m unittest discover -s tests -t .
